@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · AI Video Factory</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap"><strong>AI Video Factory</strong><nav><a href="index.html">Home</a><a href="privacy.html">Privacy Policy</a></nav></div></header>
+<main class="wrap">
+<h1>Privacy Policy</h1>
+<p class="muted">Effective date: 9 December 2026</p>
+
+<p>AI Video Factory ("the app") is a personal desktop application for Windows. It runs only on its owner's computer and helps the owner make science videos and publish them to their own YouTube channel. This policy explains what Google and YouTube data the app accesses, how it uses, stores, shares and deletes that data, and how to remove the app's access.</p>
+
+<h2>1. YouTube API Services</h2>
+<p>The app uses YouTube API Services. By using its YouTube features you agree to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Google's handling of your data is described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+<h2>2. What data the app accesses</h2>
+<p>You sign in on Google's own sign-in page. The app never sees your Google password. With your permission, the app requests these access scopes:</p>
+<table>
+<tr><th>Access (scope)</th><th>What the app does with it</th></tr>
+<tr><td>Manage your YouTube videos: upload<br><code>youtube.upload</code></td><td>Uploads a video you have approved to your own channel, with the title, description, tags, thumbnail and publish time you chose. Every upload starts as private or scheduled. The app cannot delete or edit your other videos.</td></tr>
+<tr><td>View your YouTube account<br><code>youtube.readonly</code></td><td>Reads your channel's name and public statistics, and the status of videos the app uploaded. It also reads <em>public</em> information about other science videos and channels (titles, descriptions, tags, publish dates, durations, view, like and comment counts, subscriber counts) to find growing topics.</td></tr>
+<tr><td>View YouTube Analytics reports<br><code>yt-analytics.readonly</code></td><td>Reads your own channel's statistics (views, engaged views, watch time, average view duration, average percentage viewed, likes, comments, shares, subscribers gained, Shorts compared with longer videos). The app shows them to you and uses them to judge which kinds of topics work best for your channel.</td></tr>
+</table>
+<p>The app does not access your Gmail, contacts, files, payment information or any other Google service.</p>
+
+<h2>3. How the data is used</h2>
+<ul>
+<li>Only to provide the features described above, for the owner of the computer the app runs on.</li>
+<li>Not for advertising, not sold, not used to build user profiles, and not used to train AI models.</li>
+<li>Nothing is published to YouTube without the owner's approval click at that moment.</li>
+</ul>
+
+<h2>4. Where the data is stored and how it is protected</h2>
+<ul>
+<li><strong>Only on your computer.</strong> The app has no servers. Your Google and YouTube data is never sent to the developer or to anyone else.</li>
+<li><strong>Sign-in tokens</strong> are encrypted with Windows Data Protection (DPAPI), so only your Windows user account can read them. They are kept in your user folder (<code>AIVideoFactory\secrets</code>) and are never shown, logged or shared.</li>
+<li><strong>Statistics and research data</strong> are kept in a local database and files in your user folder (<code>AIVideoFactory</code>).</li>
+<li>All communication with Google uses encrypted HTTPS connections.</li>
+</ul>
+
+<h2>5. Sharing and AI processing</h2>
+<p>Your Google user data is not shared with or transferred to third parties. Two narrow exceptions apply to <em>public</em> information only:</p>
+<ul>
+<li>To sort public video titles from other channels into topics, the app may send those <em>public titles</em> to Anthropic's Claude AI, using the owner's own Claude account. Your sign-in tokens, your private data and your own channel's analytics are never sent to any AI service.</li>
+<li>The app also uses free public science sources (for example NASA, NOAA and research databases). Only search words are sent to them, never Google data.</li>
+</ul>
+
+<h2>6. How long data is kept, and deletion</h2>
+<ul>
+<li>Data from YouTube API Services, including the app's cached copies, is kept for no more than 30 days unless it is refreshed by a newer request. Older data is deleted automatically. One exception: the app keeps a small log of its own uploads (which video file was uploaded, when, its YouTube video ID and upload status), so it never uploads the same video twice. You can delete this log at any time (see below).</li>
+<li>Your sign-in token is kept until you sign out. Pressing <strong>Sign out</strong> on the app's YouTube page revokes the app's access at Google and deletes the token from your computer.</li>
+<li>You can remove the app's access at any time on your Google Account's <a href="https://myaccount.google.com/permissions">Third-party apps &amp; services</a> page (also reachable at <a href="https://security.google.com/settings/security/permissions">security.google.com/settings/security/permissions</a>).</li>
+<li>To delete all locally stored data, sign out in the app, then delete the <code>AIVideoFactory</code> folder in your Windows user folder. To ask for help with deletion, email the address below. Any request is answered within 30 days.</li>
+</ul>
+
+<h2>7. Google API Services User Data Policy</h2>
+<p>AI Video Factory's use and transfer of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+<h2>8. Children</h2>
+<p>The app is not directed at children and is used only by its adult owner.</p>
+
+<h2>9. Changes to this policy</h2>
+<p>If this policy changes, the new version will be posted on this page with a new effective date.</p>
+
+<h2>10. Contact</h2>
+<p>Questions or deletion requests: <a href="mailto:fohnyen2668@gmail.com">fohnyen2668@gmail.com</a></p>
+</main>
+<footer><div class="wrap">© 2026 AI Video Factory · <a href="index.html">Home</a> · <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> · <a href="https://policies.google.com/privacy">Google Privacy Policy</a></div></footer>
+</body>
+</html>
